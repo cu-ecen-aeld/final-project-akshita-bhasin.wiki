@@ -12,7 +12,7 @@ In our project Environment Monitoring System, we aim to build a system to monito
 
 ## System Block Diagram 
 
-![System Block Diagram](https://drive.google.com/file/d/1mRgRlfPYIOuW5WVek_aua480qzenS4Co/view)
+![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/Block%20Diagram%20AESD.jpg)
 As shown in the block diagram above, we are using two development boards. The first board, BeagleBone Black will be running Linux OS and the second one, Tiva board will be running Free RTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor, Humidty Sensor and Air Quality Sensor will be interfaced with the BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the Tiva board.
 
 We also plan to log the sensor values on a remote PC by establishing a socket connection between the BeagleBone Black and PC. 
