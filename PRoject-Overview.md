@@ -37,7 +37,7 @@ Two Hardware Platform will be used to implement this project.
 
 The boards mentioned above have been borrowed from the Department of Electrical and Computer Engineering, CU Boulder.
 
-In addition to these, the following sensors will be used for the project: [Discuss with Akshita]
+In addition to these, the following sensors will be used for the project:
 *  Humidity Sensor
 *  Air Quality Sensor
 *  Digital Temperature Sensor
@@ -46,7 +46,7 @@ In addition to these, the following sensors will be used for the project: [Discu
 
 * FreeRTOS
 
-# Previously Discussed Content [Discuss with Akshita]
+# Previously Discussed Content
 
 * Buildroot
 * Socket Programming
@@ -54,7 +54,7 @@ In addition to these, the following sensors will be used for the project: [Discu
 
 # New Content
 
-This section includes topics not yet discussed in the course lectures. [Discuss with Akshita]
+This section includes topics not yet discussed in the course lectures.
 
 * Inter-Board Communication - UART
 * Sensor Interfacing - BeagleBone Board
@@ -67,9 +67,9 @@ N/A
 # Source Code Organization [to be done]
 TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [Bildroot Respository](https://github.com/cu-ecen-5013/final-project-madhukararora)
+Buildroot Repository will be hosted at [Buildroot Respository](https://github.com/cu-ecen-5013/final-project-madhukararora)
 
-ApplicationX code will be hosted in in a repository at [Application Repository] (https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
+Application code will be hosted in in a repository at [Application Repository] (https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
 
 We request 1 additional repositories for application of Tiva FreeRTOS.
 
