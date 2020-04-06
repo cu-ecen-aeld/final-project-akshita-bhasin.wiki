@@ -14,7 +14,7 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     |    :heavy_plus_sign:   | Both             | [BBB Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
+| Sprint 1     |   :heavy_check_mark:   | Both             | [BBB Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
 | Sprint 1     | 	  :x:           | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 1     |          :x:           | Akshita          | [BBB UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
 | Sprint 1     |          :x:           | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
