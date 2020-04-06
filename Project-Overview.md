@@ -23,8 +23,6 @@ Use of sensors:
 
 * Temperature Sensor: This sensor will be used to find the temperature. 
 
-* Air Quality Sensor: This sensor will be used to find the air quality of the environment the sensor is placed in. This sensor outputs equivalent Carbon Dioxide in ppm and Total Volatile Organic Compounds in ppb. The sensor also gives access to raw values of Ethanol.
-
 Use of actuators:
 
 * Buzzer: Alarm to indicate a crossed value in sensor.
@@ -44,7 +42,6 @@ The boards mentioned above have been borrowed from the Department of Electrical 
 
 In addition to these, the following sensors will be used for the project:
 *  Humidity Sensor
-*  Air Quality Sensor
 *  Digital Temperature Sensor
 
 # Open Source Projects Used
