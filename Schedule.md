@@ -1,4 +1,4 @@
-This page is a template for final project related scheduling tasks
+This page is contains our final project related scheduling tasks
 
 ## Status Icons
 Please use these status icons for the status column:
