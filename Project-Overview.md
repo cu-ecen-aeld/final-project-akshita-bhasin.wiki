@@ -67,12 +67,11 @@ This section includes topics not yet discussed in the course lectures.
 * FreeRTOS
 * Communication Protocols - I2C, UART
 
-# Shared Material [confirm]
+# Shared Material
 
 N/A 
 
-# Source Code Organization [to be done]
-TBD: Modify the content below:
+# Source Code Organization
 
 Buildroot Repository will be hosted at [Buildroot Respository](https://github.com/cu-ecen-5013/final-project-madhukararora)
 
@@ -82,7 +81,6 @@ We request 1 additional repositories for application of Tiva FreeRTOS.
 
 # Group Overview
 
-(TBD HIGH LEVEL ROLE YET TO BE DISCUSSED AND WRITTEN)
 ## Team project members:
 
 * Akshita Bhasin
