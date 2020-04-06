@@ -74,7 +74,7 @@ Buildroot Repository will be hosted at [Buildroot Respository](https://github.co
 
 Application code will be hosted in in a repository at [Application Repository](https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
 
-We request 1 additional repositories for application of Tiva FreeRTOS.
+We request 1 additional repository for application of Tiva FreeRTOS.
 
 # Group Overview
 
