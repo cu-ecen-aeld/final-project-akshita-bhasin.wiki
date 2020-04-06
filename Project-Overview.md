@@ -25,6 +25,12 @@ Use of sensors:
 
 * Air Quality Sensor: This sensor will be used to find the air quality of the environment the sensor is placed in. This sensor outputs equivalent Carbon Dioxide in ppm and Total Volatile Organic Compounds in ppb. The sensor also gives access to raw values of Ethanol.
 
+Use of actuators:
+
+* Buzzer: Alarm to indicate a crossed value in sensor.
+
+* LED: Indicating environment quality.
+
 # Target Build System
 Buildroot is being used to setup the BeagleBone Black Hardware. 
 
@@ -56,7 +62,9 @@ In addition to these, the following sensors will be used for the project:
 This section includes topics not yet discussed in the course lectures.
 
 * Inter-Board Communication - UART
-* Sensor Interfacing - BeagleBone Board
+* Inter process communication - message queues
+* Sensor Interfacing - BeagleBone Board using I2C
+* FreeRTOS
 * Communication Protocols - I2C, UART
 
 # Shared Material [confirm]
@@ -81,4 +89,4 @@ We request 1 additional repositories for application of Tiva FreeRTOS.
 * Madhukar Arora
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+[Project Schedule](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki/Schedule)
