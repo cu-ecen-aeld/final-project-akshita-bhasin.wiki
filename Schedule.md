@@ -21,7 +21,6 @@ Please use these status icons for the status column:
 | Sprint 2     |          :x:           | TBD              | [Implement I2C Char Driver](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
 | Sprint 2     | 	  :x:           | TBD              | [Interface Temperature Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 2     |          :x:           | TBD              | [Interface Humidity Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
-| Sprint 2     |          :x:           | TBD              | [Interface Air Quality Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
 | Sprint 2     | 	  :x:           | TBD              | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 2     |          :x:           | TBD              | [Implement message queue FreeRTOS](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
 | Sprint 2     |          :x:           | TBD              | [Implement mutex/semaphore FreeRTOS](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
