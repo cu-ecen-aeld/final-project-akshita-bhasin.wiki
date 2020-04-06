@@ -1,14 +1,14 @@
 ## GOALS AND MOTIVATION 
 
-The coursework for ECEN 5013 - Advanced Embedded Software Development began with Linux Fundamentals and Bash Shell Scripting, and later progressed into more advanced topics like Socket Communication, Daemons, Build Tools - Buildroot and Yocto, Linked Lists, Circular Buffers and finally Character Drivers. After gaining some experience in these concepts, our motivation is to further wet our hands into topics like Inter-Board Communication, Inter-Process Communication, and Free-RTOS.
+With the course ECEN 5013 - Advanced Embedded Software Development we got some experience with Linux Fundamentals and Bash Shell Scripting, and later dwelled into advanced topics like Socket Communication, Daemons, Build Tools - Buildroot and Yocto, Linked Lists, Circular Buffers and finally Character Drivers.
 
-Embedded Systems are utilized in the real world to sense some data, perform some computation on the data, and produce an output(actuation) based on the computation. Our goal is to utilize the concepts learnt in this class and develop an Embedded System running on Linux, and deploy it for an application i.e. Environment Monitoring System.  
+Embedded Systems are utilized in the real world to sense some data, perform some computation on the data, and produce an output(actuation) based on the computation. Our goal is to utilize the concepts learnt in this class and develop an Embedded System running on Linux, and deploy it for our application i.e. Environment Monitoring System.  
 
-The idea of doing an inter-board communication between the BeagleBone and TIVA board (such that sensor data aquistion lies on one board and control lies on the other board) has been taken from earlier semester AESD coursework. 
+With some knowledge of the above concepts, we would like to further wet our hands into topics like Inter-Board Communication, Inter-Process Communication, and Free-RTOS.
 
 ## ENVIRONMENT MONITORING SYSTEM OVERVIEW
 
-In our project Environment Monitoring System, we aim to build a system to monitor environment parameters like temperature, humidity and air quality. 
+In our project Environment Monitoring System, we aim to build a system to monitor environment parameters like temperature and humidity. These sensor values will be processed and based on this, a buzzer and a status LED will be actuated.  
 
 ## System Block Diagram 
 
