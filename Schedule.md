@@ -17,7 +17,7 @@ Please use these status icons for the status column:
 | Sprint 1     |   :heavy_check_mark:   | Both             | [BBB Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
 | Sprint 1     |          :x:           | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 1     |   :heavy_plus_sign:    | Akshita          | [BBB UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
-| Sprint 1     |   :heavy_plus_sign:    | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
+| Sprint 1     |  :heavy_check_mark:    | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
 | Sprint 2     |          :x:           | TBD              | [Implement I2C Char Driver] |
 | Sprint 2     | 	  :x:           | TBD              | [Interface Temperature Sensor] |
 | Sprint 2     |          :x:           | TBD              | [Interface Humidity Sensor] |
