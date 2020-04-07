@@ -60,7 +60,7 @@ This section includes topics not yet discussed in the course lectures.
 
 * Inter-Board Communication - UART
 * Inter process communication - message queues
-* Sensor Interfacing - BeagleBone Board using I2C
+* Sensor Interfacing - BeagleBone Board using I2C Driver
 * FreeRTOS
 * Communication Protocols - I2C, UART
 
