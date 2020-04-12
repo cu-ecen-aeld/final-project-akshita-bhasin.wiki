@@ -25,7 +25,7 @@ Please use these status icons for the status column:
 | Sprint 2     |          :x:           | Madhukar         | [Implement message queue FreeRTOS] |
 | Sprint 2     |          :x:           | Madhukar         | [Implement mutex/semaphore FreeRTOS] |
 | Sprint 3     | 	  :x:           | Akshita          | [Implement Shared Memory] |
-| Sprint 3     | 	  :x:           | TBD              | [Implement Logger Setup] |
-| Sprint 3     |          :x:           | TBD              | [Communicate between BBB and Tiva using UART] |
-| Sprint 3     |         :x:            | TBD              | [Server-socket with remote PC] |
+| Sprint 3     | 	  :x:           | Akshita          | [Implement Logger Setup] |
+| Sprint 3     |          :x:           | Akshita          | [Communicate between BBB and Tiva using UART] |
+| Sprint 3     |         :x:            | Madhukar         | [Server-socket with remote PC] |
 | Sprint 3     |          :x:           | Both             | [Validation, bug fixes] |
