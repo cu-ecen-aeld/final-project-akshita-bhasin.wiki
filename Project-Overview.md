@@ -72,9 +72,9 @@ N/A
 
 Buildroot Repository will be hosted at [Buildroot Respository](https://github.com/cu-ecen-5013/final-project-madhukararora)
 
-Application code will be hosted in in a repository at [Application Repository](https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
+Application code will be hosted in a repository at [BBB Application Repository](https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
 
-We request 1 additional repository for application of Tiva FreeRTOS.
+Tiva Implementation code will be hosted at [Tiva Implementation Repository](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva)
 
 # Group Overview
 
