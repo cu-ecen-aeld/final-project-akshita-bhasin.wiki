@@ -15,15 +15,16 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     |   :heavy_check_mark:   | Both             | [BBB Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
-| Sprint 1     |          :x:           | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
+| Sprint 1     |   :heavy_plus_sign:    | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 1     |   :heavy_plus_sign:    | Akshita          | [BBB UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
 | Sprint 1     |  :heavy_check_mark:    | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
-| Sprint 2     |          :x:           | TBD              | [Implement I2C Char Driver] |
-| Sprint 2     | 	  :x:           | TBD              | [Interface Temperature Sensor] |
-| Sprint 2     |          :x:           | TBD              | [Interface Humidity Sensor] |
-| Sprint 2     | 	  :x:           | TBD              | [Interface Actuators] |
-| Sprint 2     |          :x:           | TBD              | [Implement message queue FreeRTOS] |
-| Sprint 2     |          :x:           | TBD              | [Implement mutex/semaphore FreeRTOS] |
+| Sprint 2     |          :x:           | Akshita          | [Implement I2C Driver] |
+| Sprint 2     | 	  :x:           | Akshita          | [Interface Temperature Sensor] |
+| Sprint 2     |          :x:           | Madhukar         | [Interface Humidity Sensor] |
+| Sprint 2     | 	  :x:           | Akshita          | [Interface Actuators] |
+| Sprint 2     |          :x:           | Madhukar         | [Implement message queue FreeRTOS] |
+| Sprint 2     |          :x:           | Madhukar         | [Implement mutex/semaphore FreeRTOS] |
+| Sprint 3     | 	  :x:           | Akshita          | [Implement Shared Memory] |
 | Sprint 3     | 	  :x:           | TBD              | [Implement Logger Setup] |
 | Sprint 3     |          :x:           | TBD              | [Communicate between BBB and Tiva using UART] |
 | Sprint 3     |         :x:            | TBD              | [Server-socket with remote PC] |
