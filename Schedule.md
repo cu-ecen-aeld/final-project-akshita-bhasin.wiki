@@ -15,7 +15,7 @@ Please use these status icons for the status column:
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     |   :heavy_check_mark:   | Both             | [BBB Buildroot Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/1) |
-| Sprint 1     |   :heavy_plus_sign:    | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
+| Sprint 1     |   :heavy_check_mark:   | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 1     |  :heavy_check_mark:    | Akshita          | [BBB UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
 | Sprint 1     |  :heavy_check_mark:    | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
 | Sprint 2     |          :x:           | Akshita          | [Communicate between BBB and Tiva using UART](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/6) |
