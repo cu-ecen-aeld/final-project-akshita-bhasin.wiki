@@ -18,8 +18,8 @@ Please use these status icons for the status column:
 | Sprint 1     |   :heavy_check_mark:   | Madhukar         | [Tiva UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/2) |
 | Sprint 1     |  :heavy_check_mark:    | Akshita          | [BBB UART Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/3) |
 | Sprint 1     |  :heavy_check_mark:    | Madhukar         | [FreeRTOS Environment Setup](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/4) |
-| Sprint 2     |          :x:           | Akshita          | [Communicate between BBB and Tiva using UART](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/6) |
-| Sprint 2     |          :x:           | Akshita          | [Implement I2C Driver](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/5) |
+| Sprint 2     |  :heavy_plus_sign:     | Akshita          | [Communicate between BBB and Tiva using UART](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/6) |
+| Sprint 2     |  :heavy_plus_sign:     | Akshita          | [Implement I2C Driver](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/5) |
 | Sprint 2     | 	  :x:           | Akshita          | [Interface Temperature Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/7) |
 | Sprint 2     |          :x:           | Madhukar         | [Interface Humidity Sensor](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/1) |
 | Sprint 2     | 	  :x:           | Akshita          | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/8) |
