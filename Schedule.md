@@ -21,10 +21,10 @@ Please use these status icons for the status column:
 | Sprint 2     |          :x:           | Akshita          | [Communicate between BBB and Tiva using UART](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/6) |
 | Sprint 2     |          :x:           | Akshita          | [Implement I2C Driver](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/5) |
 | Sprint 2     | 	  :x:           | Akshita          | [Interface Temperature Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/7) |
-| Sprint 2     |          :x:           | Madhukar         | [Interface Humidity Sensor] |
+| Sprint 2     |          :x:           | Madhukar         | [Interface Humidity Sensor](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/1) |
 | Sprint 2     | 	  :x:           | Akshita          | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/8) |
-| Sprint 2     |          :x:           | Madhukar         | [Implement message queue FreeRTOS] |
-| Sprint 2     |          :x:           | Madhukar         | [Implement mutex/semaphore FreeRTOS] |
+| Sprint 2     |          :x:           | Madhukar         | [Implement message queue FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/3) |
+| Sprint 2     |          :x:           | Madhukar         | [Implement mutex/semaphore FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/2) |
 | Sprint 3     | 	  :x:           | Akshita          | [Implement Shared Memory] |
 | Sprint 3     | 	  :x:           | Akshita          | [Implement Logger Setup] |
 | Sprint 3     |         :x:            | Madhukar         | [Server-socket with remote PC] |
