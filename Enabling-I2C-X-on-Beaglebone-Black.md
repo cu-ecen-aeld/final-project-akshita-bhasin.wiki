@@ -3,7 +3,7 @@
 Steps similar to [Enabling UART on BBB](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Enabling-UART-on-BeagleBone-Black)
 
 
-See the pull request at https://github.com/cu-ecen-5013/buildroot-assignments-base/pull/4 which shows the steps to enable I2C-1 on BeagleBone Black running bare Linux built using Buildroot as described below.
+Browse files in this commit which shows the steps to enable I2C-1 on BeagleBone Black running bare Linux built using Buildroot as described below.
 
 
 Similar steps as UART.
@@ -20,7 +20,7 @@ Similar steps as UART.
 
 **Step 2:**
 
-* Create a directory linux in base_external/patches and place [this patch]() in it.
+* Create a directory linux in base_external/patches and place [this patch](https://github.com/cu-ecen-5013/final-project-madhukararora/blob/f459f6ba56ebb6c76045f0c71a94aa9b4ca676f4/base_external/patches/linux/i2c1.patch) in it.
 
 
 **Step 3:**
