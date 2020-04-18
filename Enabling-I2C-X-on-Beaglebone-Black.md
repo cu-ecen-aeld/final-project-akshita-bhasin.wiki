@@ -40,8 +40,10 @@ Similar steps as UART.
 **Proof:**
 
 Before application of patch: 
+
 ![Before_I2C_1](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/before_i2c.png)
 
 
 After application of patch:
+
 ![After_I2C_1](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/i2c_after.png)
