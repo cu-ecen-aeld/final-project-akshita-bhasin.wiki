@@ -19,10 +19,12 @@ Go into buildroot directory and run the following commands in order:
 
 make linux-dirclean
 make linux-patch
+
 Step 4:
 Run build.sh present in project root directory.
 
 Proof:
+
 Before application of patch: 
 ![Before_I2C_1](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/before_i2c.png)
 
