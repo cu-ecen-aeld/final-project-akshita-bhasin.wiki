@@ -22,8 +22,8 @@ Please use these status icons for the status column:
 | Sprint 2     |     Task Dropped       | Akshita          | [Implement I2C Driver](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/5) |
 | Sprint 2     |   :heavy_check_mark:   | Akshita          | [Implement I2C Patch](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/11)
 | Sprint 2     |    :heavy_check_mark:  | Akshita          | [Interface Temperature Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/7) |
-| Sprint 2     |     :heavy_plus_sign:  | Madhukar         | [Interface Humidity Sensor](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/1) |
-| Sprint 2     |     :heavy_plus_sign:  | Akshita          | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/8) |
+| Sprint 2     |       :red_circle:     | Madhukar         | [Interface Humidity Sensor](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/1) |
+| Sprint 2     |    :heavy_check_mark:  | Akshita          | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/8) |
 | Sprint 2     |   :heavy_check_mark:   | Akshita          | [Implement message queue FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/3) |
 | Sprint 2     |   :heavy_check_mark:   | Madhukar         | [Implement mutex/semaphore FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/2) |
 | Sprint 2     |    :heavy_plus_sign:   | Akshita         | [Restructure github to have one main and other inc and src](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/9)
