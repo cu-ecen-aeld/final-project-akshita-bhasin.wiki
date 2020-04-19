@@ -26,8 +26,10 @@ Please use these status icons for the status column:
 | Sprint 2     |    :heavy_check_mark:  | Akshita          | [Interface Actuators](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/8) |
 | Sprint 2     |   :heavy_check_mark:   | Akshita          | [Implement message queue FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/3) |
 | Sprint 2     |   :heavy_check_mark:   | Madhukar         | [Implement mutex/semaphore FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/2) |
-| Sprint 2     |    :heavy_plus_sign:   | Akshita         | [Restructure github to have one main and other inc and src](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/9)
+| Sprint 2     |          :x:           | Madhukar         | [Implement server side socket] |
+| Sprint 2     |    :heavy_plus_sign:   | Akshita          | [Restructure github to have one main and other inc and src](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/9)
 | Sprint 3     |    :heavy_plus_sign:   | Akshita          | [Processor sensor data and calculate values for actuators - Tiva side](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/5)
+| Sprint 3     |       :red_circle:     | Madhukar         | [Humidity Sensor Interfacing - Continued] |
 | Sprint 3     | 	  :x:           | Akshita          | [Implement Message Queue BBB] |
 | Sprint 3     | 	  :x:           | Akshita          | [Implement Logger Setup] |
 | Sprint 3     |          :x:           | Madhukar         | [Server-socket with remote PC] |
