@@ -13,7 +13,7 @@ In our project Environment Monitoring System, we aim to build a system to monito
 ## System Block Diagram 
 
 ![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/Block%20Diagram%20AESD.jpg)
-As shown in the block diagram above, we are using two development boards. The first board, BeagleBone Black will be running Linux OS and the second one, Tiva board will be running Free RTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor, Humidty Sensor and Air Quality Sensor will be interfaced with the BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the Tiva board.
+As shown in the block diagram above, we are using two development boards. The first board, BeagleBone Black will be running Linux OS and the second one, Tiva board will be running Free RTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor, Humidity Sensor and Air Quality Sensor will be interfaced with the BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the Tiva board.
 
 We also plan to log the sensor values on a remote PC by establishing a socket connection between the BeagleBone Black and PC. 
 
@@ -35,7 +35,7 @@ Buildroot is being used to setup the BeagleBone Black Hardware.
 # Hardware Platform
 
 Two Hardware Platform will be used to implement this project.
-* 1 BeagleBone Black running Linux
+* 2 BeagleBone Black running Linux
 * 1 Tiva C Series(TM4C123G) LaunchPad running FreeRTOS
 
 The boards mentioned above have been borrowed from the Department of Electrical and Computer Engineering, CU Boulder.
@@ -52,21 +52,20 @@ In addition to these, the following sensors will be used for the project:
 
 * Buildroot
 * Socket Programming
-* Char-Driver Implementation
 
 # New Content
 
 This section includes topics not yet discussed in the course lectures.
 
 * Inter-Board Communication - UART
-* Inter process communication - message queues
+* Inter process communication - message queues, shared memory
 * Sensor Interfacing - BeagleBone Board using I2C Driver
 * FreeRTOS
 * Communication Protocols - I2C, UART
 
 # Shared Material
 
-N/A 
+FreeRTOS 
 
 # Source Code Organization
 
