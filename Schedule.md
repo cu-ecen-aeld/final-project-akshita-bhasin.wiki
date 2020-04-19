@@ -28,7 +28,7 @@ Please use these status icons for the status column:
 | Sprint 2     |   :heavy_check_mark:   | Madhukar         | [Implement mutex/semaphore FreeRTOS](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/2) |
 | Sprint 2     |   :heavy_check_mark:    | Madhukar         | [Implement server side socket](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/12)|
 | Sprint 2     |   :heavy_check_mark:   | Akshita          | [Start restructuring github to have one main and other inc and src](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/9) |
-| Sprint 3     |          :x:           | Madhukar         | [Implement client-socket] |
+| Sprint 3     |          :x:           | Madhukar         | [Implement client-socket](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/13)|
 | Sprint 3     |    :heavy_plus_sign:   | Akshita          | [Processor sensor data and calculate values for actuators - Tiva side](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/5)
 | Sprint 3     |       :red_circle:     | Madhukar         | [Humidity Sensor Interfacing - Continued] |
 | Sprint 3     |    :heavy_plus_sign:   | Akshita          | [Implement Shared Memory BBB](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/10) |
