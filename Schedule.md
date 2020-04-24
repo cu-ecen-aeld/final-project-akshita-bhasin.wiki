@@ -32,5 +32,6 @@ Please use these status icons for the status column:
 | Sprint 3     |    :heavy_plus_sign:   | Akshita          | [Processor sensor data and calculate values for actuators - Tiva side](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/5)
 | Sprint 3     |       Task Dropped     | Madhukar         | [Humidity Sensor Interfacing - Continued](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/14) |
 | Sprint 3     |   :heavy_plus_sign:    | Madhukar         | [Interfacing Ambient Light Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/17) |
-| Sprint 3     |    :heavy_plus_sign:   | Akshita          | [Implement Shared Memory BBB](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/10) |
-| Sprint 3     |          :x:           | Both             | [Validation, bug fixes](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/15) |
+| Sprint 3     |    :heavy_check_mark:   | Akshita          | [Implement Shared Memory BBB](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/10) |
+|Sprint 3.     |    :heavy_plus_sign:.  | Akshita.         | [Integrate Tiva code, implement application, and test](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/6) |
+| Sprint 3     |          :x:           | Both             | [Integration, Validation, bug fixes](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/15) |
