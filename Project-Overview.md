@@ -8,26 +8,27 @@ With some knowledge of the above concepts, we would like to further wet our hand
 
 ## ENVIRONMENT MONITORING SYSTEM OVERVIEW
 
-In our project Environment Monitoring System, we aim to build a system to monitor environment parameters like temperature and humidity. These sensor values will be processed and based on this, a buzzer and a status LED will be actuated.  
+In our project Environment Monitoring System, we aim to build a system to monitor environment parameters like temperature and ambient light conditions (Update : Earlier planned to use a humidity sensor). These sensor values will be processed and based on this, a buzzer and a status LED will be actuated.  
 
 ## System Block Diagram 
 
-![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/Block%20Diagram%20AESD.png)
-As shown in the block diagram above, we are using two development boards. The first board, BeagleBone Black will be running Linux OS and the second one, Tiva board will be running Free RTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor, Humidity Sensor and Air Quality Sensor will be interfaced with the BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the Tiva board.
+![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/AESD%20BLOCK%20DIAGRAM(1).jpg)
 
-We also plan to log the sensor values on a remote PC by establishing a socket connection between the BeagleBone Black and PC. 
+As shown in the block diagram above, we are using three development boards. The two BeagleBone Black boards will be running Linux OS and the third, TIVA board will be running FreeRTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor and Ambient Light Sensor will be interfaced with the  Server BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the TIVA board.
+
+We also plan to log the sensor values on another BeagleBone Black(Client in this case)by establishing a socket communication between the server BeagleBone and the client BeagleBone. 
 
 Use of sensors:
 
-* Humidity Sensor: This sensor will be used to find the relative humidity of the environment the sensor is placed in. 
+* Ambient Light Sensor: This sensor will be used to find the ambient light conditions of the environment the sensor is placed in. 
 
 * Temperature Sensor: This sensor will be used to find the temperature. 
 
 Use of actuators:
 
-* Buzzer: Alarm to indicate a crossed value in sensor.
+* Buzzer: Alarm to indicate a crossed value in temperature sensor.
 
-* LED: Indicating environment quality.
+* LED: Indicating a dim condition in the environment.
 
 # Target Build System
 Buildroot is being used to setup the BeagleBone Black Hardware. 
@@ -36,13 +37,13 @@ Buildroot is being used to setup the BeagleBone Black Hardware.
 
 Two Hardware Platform will be used to implement this project.
 * 2 BeagleBone Black running Linux
-* 1 Tiva C Series(TM4C123G) LaunchPad running FreeRTOS
+* 1 TIVA C Series(TM4C123G) LaunchPad running FreeRTOS
 
 The boards mentioned above have been borrowed from the Department of Electrical and Computer Engineering, CU Boulder.
 
 In addition to these, the following sensors will be used for the project:
-*  Humidity Sensor
-*  Digital Temperature Sensor
+*  Ambient Light Sensor VEML6030
+*  Digital Temperature Sensor TMP102
 
 # Open Source Projects Used
 
@@ -74,6 +75,14 @@ Buildroot Repository will be hosted at [Buildroot Respository](https://github.co
 Application code will be hosted in a repository at [BBB Application Repository](https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
 
 Tiva Implementation code will be hosted at [Tiva Implementation Repository](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva)
+
+#Update
+
+##Dropped Humidity Sensor
+Earlier we planned on using a Humidity Sensor to monitor the humidity in the environment system we planned to build. Unfortunately, the sensor burned out and we could not procure another one well in time to implement that. Instead, we borrowed an ambient light sensor to monitor the ambient light conditions of the environment the sensor is placed in. 
+
+##Used another BeagleBone Black to log sensor values
+Instead of using a PC to log sensor values, we are using another BeagleBone Black as client to log the values received from server BeagleBone.  
 
 # Group Overview
 
