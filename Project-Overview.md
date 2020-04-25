@@ -76,12 +76,12 @@ Application code will be hosted in a repository at [BBB Application Repository](
 
 Tiva Implementation code will be hosted at [Tiva Implementation Repository](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva)
 
-#Update
+# Update
 
-##Dropped Humidity Sensor
+## Dropped Humidity Sensor
 Earlier we planned on using a Humidity Sensor to monitor the humidity in the environment system we planned to build. Unfortunately, the sensor burned out and we could not procure another one well in time to implement that. Instead, we borrowed an ambient light sensor to monitor the ambient light conditions of the environment the sensor is placed in. 
 
-##Used another BeagleBone Black to log sensor values
+## Used another BeagleBone Black to log sensor values
 Instead of using a PC to log sensor values, we are using another BeagleBone Black as client to log the values received from server BeagleBone.  
 
 # Group Overview
