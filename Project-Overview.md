@@ -12,11 +12,11 @@ In our project Environment Monitoring System, we aim to build a system to monito
 
 ## System Block Diagram 
 
-![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/AESD%20BLOCK%20DIAGRAM(1).jpg)
+![System Block Diagram](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/AESD%20BLOCK%20DIAGRAM.jpg)
 
-As shown in the block diagram above, we are using three development boards. The two BeagleBone Black boards will be running Linux OS and the third, TIVA board will be running FreeRTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor and Ambient Light Sensor will be interfaced with the  Server BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the TIVA board.
+As shown in the block diagram above, we are using three development boards. The two BeagleBone Black boards will be running Linux OS and the third, TIVA board will be running FreeRTOS. All the sensors used in implementing our Environment Monitoring System, i.e. Temperature Sensor and Ambient Light Sensor will be interfaced with the  Client BeagleBone Black Development kit using I2C communication protocol whereas all the processing and decision making for the sensors will be executed on the TIVA board.
 
-We also plan to log the sensor values on another BeagleBone Black(Client in this case)by establishing a socket communication between the server BeagleBone and the client BeagleBone. 
+We also plan to log the sensor values on another BeagleBone Black(Server in this case)by establishing a socket communication between the server BeagleBone and the client BeagleBone. 
 
 Use of sensors:
 
@@ -74,7 +74,7 @@ Buildroot Repository will be hosted at [Buildroot Respository](https://github.co
 
 Application code will be hosted in a repository at [BBB Application Repository](https://github.com/cu-ecen-5013/final-project-akshita-bhasin)
 
-Tiva Implementation code will be hosted at [Tiva Implementation Repository](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva)
+TIVA Implementation code will be hosted at [TIVA Implementation Repository](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva)
 
 # Update
 
