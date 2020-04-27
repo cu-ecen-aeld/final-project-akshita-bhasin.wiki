@@ -21,5 +21,6 @@ Challenges faced during the course of the project:
 
 * UART Communication Setup on TIVA and Loop Back.
 * Inter-Board Communication using UART.
-* Interfacing Peripherals with BeagleBone Black. 
+* Interfacing Peripherals with BeagleBone Black.
+* Using Mutex and Semaphores in FreeRTOS.  
 
