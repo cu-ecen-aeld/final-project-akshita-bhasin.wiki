@@ -33,6 +33,6 @@ Please use these status icons for the status column:
 | Sprint 3     |       Task Dropped     | Madhukar         | [Humidity Sensor Interfacing - Continued](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/14) |
 | Sprint 3     |   :heavy_check_mark:    | Madhukar         | [Interfacing Ambient Light Sensor](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/17) |
 | Sprint 3     |    :heavy_check_mark:  | Akshita          | [Implement Shared Memory BBB](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/10) |
-| Sprint 3     |   :heavy_plus_sign:    | Madhukar         | [Adding Timestamps and Logging Sensor Data on Client Side](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/18) |
+| Sprint 3     |   :heavy_check_mark:    | Madhukar         | [Adding Timestamps and Logging Sensor Data on Client Side](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/18) |
 |Sprint 3      |   :heavy_check_mark:   | Akshita          | [Integrate Tiva code, implement application, and test](https://github.com/cu-ecen-5013/s20-environmental-monitoring-tiva/issues/6) |
 | Sprint 3     |   :heavy_check_mark:   | Akshita          | [Integration, Validation, bug fixes](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/issues/15) |
