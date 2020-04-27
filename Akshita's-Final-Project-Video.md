@@ -3,7 +3,7 @@
 This page provide's an overview of Akshita Bhasin's contribution to the AESD Final Project [**Smart Environmental Monitoring System**](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki)
 
 # Video Outline
-See [My Video Demonstration]
+See [My Video Demonstration](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki/Akshita's-Final-Project-Video)
 
 The video demonstrates:
 * TMP102 using I2C
