@@ -36,7 +36,7 @@ Run `build.sh` present in project root directory.
 
 ### **Proof:**
 
-For UART:
+**For UART:**
 
 Before application of patch:
 
@@ -45,6 +45,9 @@ Before application of patch:
 After application of patch:
 
 ![](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/after_uart.PNG)
+
+**For I2C:**
+
 
 Before application of patch:
  
