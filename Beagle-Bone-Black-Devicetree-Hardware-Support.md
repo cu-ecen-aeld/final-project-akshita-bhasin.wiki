@@ -12,7 +12,7 @@ Similar steps should work for enabling SPI(it has not been tested).
 
 
 ### **Step 2:**
-* For adding I2C support, enable I2CTools in your buildroot configuration.(For SPI you enable SPI tools and SPIdev).
+* For adding I2C support, enable busy_box_show_others enable I2C-tools in your buildroot configuration.(For SPI you enable SPI tools and SPIdev).
 * Save this configuration using 'save_config.sh'.
 
 ### **Step 3:**
