@@ -24,13 +24,13 @@ Create a directory `linux` in `base_external/patches'
 (The UART patch above is modified version of the [original patch](https://groups.google.com/forum/#!topic/linux.kernel/kwYvQJjJWpg).
 Refer to the [pinout](https://www.mathworks.com/help/supportpkg/beagleboneio/ug/beaglebone_black_pinmap.png), [P8](https://vadl.github.io/images/bbb/P8Header.png) and [P9](https://vadl.github.io/images/bbb/P9Header.png) headers of BBB for content. The I2C patch is done in a similar manner as the UART patch but also referring to this [overlay](https://github.com/victronenergy/venus/wiki/bbb-i2c-(rtc-and-eeprom)).)
 
-### **Step 3:**
+### **Step 4:**
 
 Go into buildroot directory and run the following commands in order:
 1. `make linux-dirclean`
 1. `make linux-patch`
 
-### **Step 4:**
+### **Step 5:**
 
 Run `build.sh` present in project root directory.
 
@@ -39,15 +39,19 @@ Run `build.sh` present in project root directory.
 For UART:
 
 Before application of patch:
+
 ![](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/before_uart.PNG)
 
 After application of patch:
+
 ![](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/after_uart.PNG)
 
-Before application of patch: 
+Before application of patch:
+ 
 ![Before_I2C_1](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/before_i2c.png)
 
 After application of patch:
+
 ![After_I2C_1](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/blob/master/wiki_images/i2c_after.png)
 
 ### **Other References:**
