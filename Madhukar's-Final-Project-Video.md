@@ -3,7 +3,7 @@ This page provides an overview of Madhukar's contribution to the AESD Final Proj
 
 # Video Outline
 
-Click on the link to view the video **inset link to the video**
+Click on the [link](https://drive.google.com/file/d/1m51vVyqJFlsLjqJvvUnI1IgVlKY5g098/view?usp=sharing) to view the video: 
 
 The video demonstrates:
 * Inter-Board Communication between Beagle Bone Black and Texas Instruments TIVA Board.
