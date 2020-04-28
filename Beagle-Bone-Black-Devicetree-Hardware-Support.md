@@ -1,6 +1,7 @@
 **NOTE**: This version has been tested on Buildroot version **2019.05.x**
 
 See the pull request at https://github.com/cu-ecen-5013/buildroot-assignments-base/pull/4 which shows the steps to enable UART 1, 4 and 5 on BeagleBone Black running bare Linux built using Buildroot as described below.
+
 Also see the pull request at https://github.com/cu-ecen-5013/buildroot-assignments-base/pull/16 which shows the steps to enable I2C-1 on the Beaglebone Black running bare Linux builf using buildroot.
 
 Similar steps should work for enabling SPI(it has not been tested).
