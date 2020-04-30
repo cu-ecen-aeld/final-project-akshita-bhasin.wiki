@@ -91,5 +91,10 @@ Instead of using a PC to log sensor values, we are using another BeagleBone Blac
 * Akshita Bhasin
 * Madhukar Arora
 
+# Student Video Demos
+[Akshita Bhasin](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki/Akshita's-Final-Project-Video)
+[Madhukar Arora](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki/Madhukar's-Final-Project-Video)
+
+
 # Schedule Page
 [Project Schedule](https://github.com/cu-ecen-5013/final-project-akshita-bhasin/wiki/Schedule)
